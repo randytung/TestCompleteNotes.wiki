@@ -15,5 +15,15 @@ Helps you understand you tests and see what worked and what failed
   * Log.Error will fail and stop running all of the subsequent tests
     * In order to prevent it from stopping, go into Tools, Current Project Properties, Playback, and uncheck Stop on Error
 
+## Create Testlog Folders and Attributes
+KeyWordTests
+* go into operations and Log Attributes
+  * this can control the attributes of your log message, but then you must add that attribute as a parameter inside the log message that you wish to change
+  * can use Last Operation Result to use the Log Attribute that you placed before the log message
+* Create Folders to sort the Log messages when running different types of tests overnight
+  * Go to operations, and Append Log Folder, give it a name, and place it before the Log messages
+  * After all of the log messages that you want to use are completed, use Pop Log Folder
+
+
 
 
