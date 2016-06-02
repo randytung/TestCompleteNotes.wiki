@@ -18,3 +18,12 @@ Before starting to record your script, you can go into the Object Browser, find 
 * Checking the box, Extend Find, will help solve that problem because now, it knows that it is a child, but it doesn't have to be a direct child
   * Therefore, it will go through all of the levels of its children until it finds the correct Object. 
   * Easier to read and understand, solves hierarchy problems
+
+## Dynamic Object Location
+* Name Mapping is good, but it is only useful for static data. If you are ever working with a database where the contents are dynamic, a lot of time will be wasted in order to constantly map everything. 
+* Another situation is if you were accessing a set of objects that is from an external source (EX: the control browser for VTPro comes from the Smart Graphics, not VTPro
+* In this scenario, you should use functions called FindChild and FindAllChildren in order to dynamically find objects in scripts
+  * First parameter is an array of the property names to identify the object by
+  * Second parameter is an array of the values for the respective property
+  * Third parameter is how far down the hierarchy to look for the object. 0 = Children, 1 = Children and Grandchildren, etc
+  * Example: `Call afxWnd100.FindChild(Array(“Text”), Array(“Buttons”), 0).Click()`
